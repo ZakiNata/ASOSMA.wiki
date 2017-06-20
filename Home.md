@@ -24,7 +24,7 @@
   - add a link to your fork to the introduction section.
 - [ ] Describe the given documentation and general source code structure (@ilyakrasnov).
 - [ ] Analyze and describe the main requirements/features of the product (stakeholder view) (@ilyakrasnov).
-- [ ] Analyze and describe the major or important designs with UML diagrams and or other modeling means (e.g. sketeches (Calico), views, [C4][structurizr]) (@zakinata).
+- [ ] Analyze and describe the major or important designs with UML diagrams and or other modeling means (e.g. sketeches (Calico), views, [C4][structurizr]) (@zakinata). https://blogwavi.wordpress.com/react-class-diagram/
 - [ ] Review the architectural style of the project using 2-3 of the most suitable Viewpoints and Prespectives from the course's book ([Book-Reference]). Use the book's [template](http://www.viewpoints-and-perspectives.info/vpandp/wp-content/themes/secondedition/doc/registered/RozanskiAndWoods-Architecture-Description-Template.pdf)s. We are especially concened in this stage with the Development view. Describe how you used the book's checklists to ensure that the viewpoint are well developed. (@zakinata)
 - [ ] Describe a few challenges for this project (e.g., a missing important feature, known bugs). (@leahpar47)
 - [ ] Try to validate your analysis with the project team and report about it. (@leahpar47)
