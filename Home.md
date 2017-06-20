@@ -12,7 +12,7 @@
 
 ### Stage 1 - Introducion (@leahpar47)
 
-- [ ] Start your introduction section, including:
+- [x] Start your introduction section, including:
   - General details about the project (homepage, repository, development team, communications)
   - project fit for our book (why it was chosen?).
   - Describe the model of the development process (more in stage 2).
